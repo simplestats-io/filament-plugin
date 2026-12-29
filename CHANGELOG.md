@@ -2,6 +2,14 @@
 
 All notable changes to `filament-plugin` will be documented in this file.
 
+## v1.3.1 - 2026-12-29
+
+### Changed
+
+- Removed the "Previous cycle" comparison. Bookmarked URLs and saved filters that still use it now show "Previous period".
+
+**Full Changelog**: https://github.com/simplestats-io/filament-plugin/compare/v1.3.0...v1.3.1
+
 ## v1.3.0 - 2026-10-27
 
 ### Added
