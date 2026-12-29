@@ -31,7 +31,7 @@ it('shows a cycle comparison from the url as period', function () {
 });
 
 it('shows a cycle comparison from the session as period', function () {
-    session()->put(md5(SimplestatsDashboard::class).'_filters', [
+    session()->put((new SimplestatsDashboard)->getFiltersSessionKey(), [
         'preset' => 'last_30_days',
         'comparison' => 'cycle',
     ]);
