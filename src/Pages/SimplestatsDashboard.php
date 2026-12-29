@@ -82,10 +82,11 @@ class SimplestatsDashboard extends Dashboard
                 ->options([
                     '0' => 'No comparison',
                     'period' => 'Previous period',
-                    'cycle' => 'Previous cycle',
                     'year' => 'Year over year',
                 ])
                 ->default('0')
+                // "cycle" was removed, but old sessions and bookmarked URLs can still contain it.
+                ->formatStateUsing(fn (mixed $state): mixed => $state === 'cycle' ? 'period' : $state)
                 ->selectablePlaceholder(false),
         ]);
     }
