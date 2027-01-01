@@ -12,7 +12,7 @@ The official [Filament v5](https://filamentphp.com) plugin for [SimpleStats.io](
 
 ## Requirements
 
-- PHP 8.2+
+- PHP 8.3+
 - Laravel 12+
 - Filament 5+
 - A SimpleStats.io account with an API token
